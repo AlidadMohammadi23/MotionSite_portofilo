@@ -31,10 +31,12 @@ h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.4;margin:.3rem 0 1rem;text-sha
 @keyframes float{50%{translate:0 -14px}}
 .photo{position:absolute;inset:0;transform-style:preserve-3d;border-radius:26px}
 .layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:26px;display:block}
-.l0{transform:translateZ(-70px) scale(1.12);filter:blur(10px) brightness(.55) saturate(1.6);opacity:.9}
-.l1{transform:translateZ(-25px) scale(1.04);filter:brightness(.7);opacity:.6}
-.l2{transform:translateZ(30px);box-shadow:0 40px 80px rgba(0,0,0,.55),0 0 0 2px rgba(255,255,255,.12)}
-.shine{position:absolute;inset:0;border-radius:26px;transform:translateZ(34px);background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);background-size:250% 100%;background-position:var(--sx,100%) 0;mix-blend-mode:overlay;pointer-events:none}
+.l0{transform:translateZ(-70px) scale(1.1);border-radius:0;object-fit:contain;filter:blur(18px) brightness(.5) saturate(2) hue-rotate(200deg);opacity:.7}
+.l1{transform:translateZ(-25px) scale(1.03);border-radius:0;object-fit:contain;filter:brightness(.6);opacity:.5}
+.l2{transform:translateZ(30px);border-radius:0;object-fit:contain;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.glc{display:none}
+.photo.gl-on .glc{display:block}.photo.gl-on img.l1,.photo.gl-on img.l2{display:none}
+.shine{position:absolute;inset:0;border-radius:26px;display:none;transform:translateZ(34px);background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);background-size:250% 100%;background-position:var(--sx,100%) 0;mix-blend-mode:overlay;pointer-events:none}
 .fallback{display:none;position:absolute;inset:0;border-radius:26px;place-items:center;font-size:6rem;background:linear-gradient(135deg,var(--a),var(--b));transform:translateZ(20px)}
 .photo.noimg .fallback{display:grid}.photo.noimg .layer{display:none}
 .ring{position:absolute;inset:-12%;border-radius:50%;border:2px solid;transform-style:preserve-3d}
@@ -50,6 +52,7 @@ h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.4;margin:.3rem 0 1rem;text-sha
 .c4{bottom:12%;left:-14%;transform:translateZ(150px);color:#a58cff;animation-delay:1.8s}
 .c5{bottom:-2%;right:4%;transform:translateZ(100px);color:var(--b);animation-delay:2.4s}
 .motion{margin-top:2.5rem}
+[hidden]{display:none!important}
 
 /* sections */
 .sec{padding:5rem clamp(1rem,6vw,5rem);perspective:1200px}
