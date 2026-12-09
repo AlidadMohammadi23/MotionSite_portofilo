@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پورتفولیوی سه‌بعدی | توسعه‌دهنده وب</title>
+<meta name="description" content="پورتفولیوی توسعه‌دهنده وب: HTML، CSS، JavaScript، PHP و MySQL">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#home" class="logo">&lt;/&gt; پورتفولیو</a>
+  <nav>
+    <a href="#about">درباره من</a>
+    <a href="#skills">مهارت‌ها</a>
+    <a href="#services">خدمات</a>
+    <a href="#contact">تماس</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="tag">سلام، من</p>
+      <h1>طراح و توسعه‌دهنده <span class="grad">وب</span></h1>
+      <p class="lead">وب‌سایت‌های مدرن، سریع و سه‌بعدی می‌سازم؛ از رابط کاربری تا پایگاه‌داده.</p>
+      <div class="cta">
+        <a class="btn p" href="#contact">ارتباط با من</a>
+        <a class="btn" href="#skills">مشاهده مهارت‌ها</a>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="scene" id="scene">
+        <div class="ring r1"></div>
+        <div class="ring r2"></div>
+        <div class="photo">
+          <img class="layer l0" src="assets/profile.jpg" alt="" aria-hidden="true">
+          <img class="layer l1" src="assets/profile.jpg" alt="" aria-hidden="true">
+          <img class="layer l2" src="assets/profile.jpg" alt="تصویر من">
+          <div class="shine"></div>
+          <div class="fallback">👤</div>
+        </div>
+        <span class="chip c1">HTML</span>
+        <span class="chip c2">CSS</span>
+        <span class="chip c3">JS</span>
+        <span class="chip c4">PHP</span>
+        <span class="chip c5">MySQL</span>
+      </div>
+      <button id="motionBtn" class="btn motion" hidden>فعال‌سازی حرکت دستگاه</button>
+    </div>
+  </section>
+
+  <section id="about" class="sec">
+    <h2>درباره من</h2>
+    <div class="grid one">
+      <article class="card tilt">
+        <p>من یک توسعه‌دهنده وب هستم و با زبان‌ها و ابزارهای وب کار می‌کنم. می‌توانم وب‌سایت‌های کامل طراحی و پیاده‌سازی کنم: از طراحی ظاهر و انیمیشن تا نوشتن بک‌اند و مدیریت پایگاه‌داده.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="sec">
+    <h2>مهارت‌ها</h2>
+    <div class="grid">
+      <article class="card tilt"><div class="ico">🌐</div><h3>HTML</h3><p>ساختار معنادار و دسترس‌پذیر</p><div class="bar"><i style="--w:92%"></i></div></article>
+      <article class="card tilt"><div class="ico">🎨</div><h3>CSS</h3><p>طراحی واکنش‌گرا و انیمیشن سه‌بعدی</p><div class="bar"><i style="--w:90%"></i></div></article>
+      <article class="card tilt"><div class="ico">⚡</div><h3>JavaScript</h3><p>تعامل پویا و کتابخانه‌های محبوب</p><div class="bar"><i style="--w:85%"></i></div></article>
+      <article class="card tilt"><div class="ico">🐘</div><h3>PHP</h3><p>توسعه بک‌اند و APIها</p><div class="bar"><i style="--w:80%"></i></div></article>
+      <article class="card tilt"><div class="ico">🗄️</div><h3>MySQL</h3><p>طراحی و بهینه‌سازی پایگاه‌داده</p><div class="bar"><i style="--w:80%"></i></div></article>
+      <article class="card tilt"><div class="ico">📚</div><h3>کتابخانه‌ها</h3><p>آشنایی با کتابخانه‌های این زبان‌ها</p><div class="bar"><i style="--w:75%"></i></div></article>
+    </div>
+  </section>
+
+  <section id="services" class="sec">
+    <h2>خدمات</h2>
+    <div class="grid">
+      <article class="card tilt"><div class="ico">🧩</div><h3>طراحی وب‌سایت</h3><p>سایت شخصی، شرکتی و فروشگاهی</p></article>
+      <article class="card tilt"><div class="ico">📱</div><h3>طراحی واکنش‌گرا</h3><p>سازگار با موبایل، تبلت و دسکتاپ</p></article>
+      <article class="card tilt"><div class="ico">🛠️</div><h3>بک‌اند و دیتابیس</h3><p>PHP و MySQL با امنیت بالا</p></article>
+    </div>
+  </section>
+
+  <section id="contact" class="sec">
+    <h2>تماس با من</h2>
+    <div class="grid">
+      <a class="card tilt link" href="mailto:ali.mhi2219@gmail.com"><div class="ico">✉️</div><h3>ایمیل</h3><p dir="ltr">ali.mhi2219@gmail.com</p></a>
+      <a class="card tilt link" href="tel:+93785920820"><div class="ico">📞</div><h3>تلفن</h3><p dir="ltr">+93 78 592 0820</p></a>
+      <a class="card tilt link" href="https://wa.me/93785920820" target="_blank" rel="noopener"><div class="ico">💬</div><h3>واتساپ</h3><p>ارسال پیام در واتساپ</p></a>
+    </div>
+
+    <form id="mailForm" class="card form tilt">
+      <h3>ارسال ایمیل مستقیم</h3>
+      <input name="name" placeholder="نام شما" required>
+      <input name="from" type="email" dir="ltr" placeholder="ایمیل شما" required>
+      <textarea name="msg" rows="5" placeholder="پیام شما" required></textarea>
+      <button class="btn p" type="submit">ارسال ایمیل</button>
+    </form>
+  </section>
+</main>
+
+<footer>© <span id="y"></span> — ساخته‌شده با HTML، CSS و JavaScript</footer>
+<script src="script.js"></script>
+</body>
+</html>
