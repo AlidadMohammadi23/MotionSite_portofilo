@@ -8,7 +8,7 @@
   const photo = $('.photo');
   const probe = new Image();
   probe.onerror = () => photo.classList.add('noimg');
-  probe.src = 'assets/profile.jpg';
+  probe.src = 'assets/cutout.png';
 
   const touch = matchMedia('(hover: none), (pointer: coarse)').matches;
   const scene = $('#scene');
@@ -115,7 +115,7 @@ float D(vec2 u){return texture2D(dep,u).r;}
 void main(){
   float d=D(v);
   // iterative parallax: nearer pixels move more
-  vec2 o=-m*0.045; vec2 u=v;
+  vec2 o=-m*0.075; vec2 u=v;
   for(int i=0;i<6;i++){u=v+o*(D(u)-0.35);}
   u=clamp(u,0.001,0.999);
   vec3 c=texture2D(img,u).rgb;
@@ -123,7 +123,7 @@ void main(){
   vec2 g=vec2(D(u+vec2(px.x*3.,0.))-D(u-vec2(px.x*3.,0.)),D(u+vec2(0.,px.y*3.))-D(u-vec2(0.,px.y*3.)));
   float l=dot(normalize(vec3(-g*6.,1.)),normalize(vec3(-m.x*.6,m.y*.6,1.)));
   c*=0.9+0.22*l;
-  gl_FragColor=vec4(c,1.);}`));
+  float a=texture2D(img,u).a;gl_FragColor=vec4(c*a,a);}`));
   gl.linkProgram(pr); gl.useProgram(pr);
   if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return;
   gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
@@ -144,7 +144,7 @@ void main(){
       ok(i);
     }; i.onerror = no; i.src = src;
   });
-  Promise.all([load('assets/profile.jpg', 0, 'img'), load('assets/depth.png', 1, 'dep')]).then(([im]) => {
+  Promise.all([load('assets/cutout.png', 0, 'img'), load('assets/depth.png', 1, 'dep')]).then(([im]) => {
     const dpr = Math.min(devicePixelRatio || 1, 2);
     const fit = () => {
       const r = cv.getBoundingClientRect();
